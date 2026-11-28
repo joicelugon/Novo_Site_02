@@ -118,18 +118,17 @@ h1 em { font-style: italic; font-weight: 400; }
 .contact-intro h2 { margin-top: 25px; }
 .contact-intro > p { max-width: 370px; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.85; }
 .contact-options { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-self: center; }
-.contact-card { position: relative; min-height: 175px; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 23px; border: 1px solid var(--line); background: var(--white); text-decoration: none; transition: border-color .2s, transform .2s, background .2s; }
+.contact-card { position: relative; min-height: 158px; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 20px; border: 1px solid var(--line); background: var(--white); text-decoration: none; transition: border-color .2s, transform .2s, background .2s; }
 .contact-card:hover { transform: translateY(-3px); border-color: var(--copper); background: #1b1d22; }
 .contact-whatsapp { background: #17191e; border-color: rgba(196,155,75,.4); }
 .contact-card-label { margin-bottom: 16px; color: var(--copper-light); font-size: 8px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
 .contact-card-title { margin-bottom: 4px; font: 600 22px/1.2 var(--sans); }
 .contact-card-detail { color: var(--muted); font-size: 10px; overflow-wrap: anywhere; }
 .contact-card-arrow { position: absolute; right: 18px; top: 17px; color: var(--copper-light); font-size: 17px; }
-.social-row { grid-column: 2; display: flex; align-items: center; gap: 22px; padding-top: 18px; border-top: 1px solid var(--line); }
-.social-row > span { margin-right: auto; color: var(--muted); font-size: 9px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
-.social-row a { color: #e4e1da; font-size: 11px; text-decoration: none; }
-.social-row a span { margin-left: 4px; color: var(--copper-light); }
-.social-row a:hover { color: var(--copper-light); }
+.social-card-heading { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.social-card-logo { width: 25px; height: 25px; flex: 0 0 auto; color: var(--copper-light); }
+.social-card .contact-card-label { margin: 0; }
+.social-card .contact-card-title { margin-bottom: 2px; font-size: 20px; }
 
 .site-footer { padding-top: 28px; border-top: 1px solid var(--line); background: #07080a; color: var(--paper); }
 .footer-inner { display: grid; grid-template-columns: 1.2fr .7fr 1.2fr auto; align-items: center; gap: 20px; padding-bottom: 23px; }
@@ -211,8 +210,6 @@ h1 em { font-style: italic; font-weight: 400; }
   .contact-intro h2 { margin-top: 21px; }
   .contact-options { grid-template-columns: 1fr; gap: 10px; }
   .contact-card { min-height: 132px; }
-  .social-row { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 24px; padding-top: 19px; }
-  .social-row > span { flex: 0 0 100%; }
   .site-footer { padding-top: 23px; }
   .footer-inner { grid-template-columns: 1fr auto; gap: 18px 8px; }
   .footer-oab, .footer-copy, .back-top { font-size: 8px; }
