@@ -28,10 +28,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .site-header { position: sticky; top: 0; z-index: 20; background: var(--wine); color: var(--paper); border-bottom: 1px solid rgba(255,255,255,.1); }
 .header-inner { width: min(var(--page), calc(100% - 64px)); min-height: 88px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 32px; }
 .brand { display: inline-flex; align-items: center; gap: 13px; color: inherit; text-decoration: none; flex-shrink: 0; }
-.brand-mark { width: 43px; height: 43px; display: grid; place-items: center; border: 1px solid var(--copper-light); color: var(--copper-light); font: 600 17px/1 var(--serif); letter-spacing: -.06em; transform: rotate(-3deg); }
-.brand-copy { display: flex; flex-direction: column; line-height: 1.15; }
-.brand-name { font: 500 19px/1.2 var(--serif); letter-spacing: .01em; }
-.brand-role { margin-top: 5px; color: #d4c6bf; font-size: 9px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }
+.brand-logo { display: block; width: 142px; height: 92px; object-fit: contain; }
 .main-nav { display: flex; align-items: center; gap: clamp(18px, 3vw, 38px); }
 .main-nav > a:not(.nav-cta) { color: #eee5dc; font-size: 13px; text-decoration: none; transition: color .2s ease; }
 .main-nav > a:not(.nav-cta):hover, .main-nav > a:not(.nav-cta):focus-visible { color: var(--copper-light); }
@@ -118,7 +115,7 @@ h1 em, h2 em { color: var(--copper); font-weight: 400; }
 .checklist-content > div > p:last-child { max-width: 560px; margin: 0; color: #d1c2b9; font-size: 13px; }
 .button-light { flex: 0 0 auto; background: var(--paper); color: var(--wine); }
 .button-light:hover { background: white; }
-.checklist-seal { position: absolute; right: 10%; top: -40px; color: rgba(255,255,255,.035); font: 500 220px/.9 var(--serif); letter-spacing: -.11em; transform: rotate(-10deg); }
+.checklist-seal { position: absolute; right: 10%; top: -40px; width: min(26vw, 300px); height: auto; opacity: .07; transform: rotate(-10deg); }
 
 .contact { display: grid; grid-template-columns: .9fr 1.1fr; column-gap: 9%; row-gap: 39px; padding-block: 110px 101px; }
 .contact-intro h2 { margin-top: 25px; }
@@ -139,9 +136,7 @@ h1 em, h2 em { color: var(--copper); font-weight: 400; }
 
 .site-footer { padding-top: 30px; background: var(--wine); color: var(--paper); }
 .footer-inner { display: grid; grid-template-columns: 1.2fr .7fr 1.2fr auto; align-items: center; gap: 20px; padding-bottom: 25px; }
-.footer-brand .brand-mark { width: 37px; height: 37px; font-size: 14px; }
-.footer-brand .brand-name { font-size: 16px; }
-.footer-brand .brand-role { font-size: 8px; }
+.footer-brand .brand-logo { width: 124px; height: 80px; }
 .footer-oab, .footer-copy { margin: 0; color: #c8b9af; font-size: 10px; }
 .footer-copy { text-align: center; }
 .back-top { color: #e4d8cd; font-size: 10px; text-decoration: none; }
@@ -170,8 +165,7 @@ h1 em, h2 em { color: var(--copper); font-weight: 400; }
   html { scroll-padding-top: 78px; }
   .section-wrap, .header-inner { width: calc(100% - 38px); }
   .header-inner { min-height: 76px; }
-  .brand-mark { width: 38px; height: 38px; }
-  .brand-name { font-size: 17px; }
+  .brand-logo { width: 116px; height: 75px; }
   .menu-toggle { width: 42px; height: 42px; display: grid; align-content: center; justify-items: center; gap: 6px; border: 1px solid rgba(255,255,255,.25); background: transparent; cursor: pointer; }
   .menu-toggle span { width: 17px; height: 1px; background: var(--paper); transition: transform .2s ease; }
   .menu-toggle[aria-expanded="true"] span:first-child { transform: translateY(3.5px) rotate(45deg); }
@@ -215,7 +209,7 @@ h1 em, h2 em { color: var(--copper); font-weight: 400; }
   .checklist-strip { padding-block: 42px 48px; }
   .checklist-content { align-items: flex-start; flex-direction: column; gap: 23px; margin-top: 22px; }
   .checklist-content h2 { max-width: 450px; }
-  .checklist-seal { top: -5px; right: -7px; font-size: 140px; }
+  .checklist-seal { top: 16px; right: -25px; width: 180px; }
   .contact { display: block; padding-block: 75px 72px; }
   .contact-intro { margin-bottom: 30px; }
   .contact-intro h2 { margin-top: 21px; }
