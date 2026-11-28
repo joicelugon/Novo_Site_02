@@ -62,7 +62,7 @@ h1 em, h2 em { color: var(--copper); font-weight: 400; }
 .hero-art { position: relative; z-index: 2; max-width: 380px; justify-self: end; padding: 18px 18px 16px; background: var(--wine); color: var(--paper); box-shadow: 24px 25px 0 rgba(155,100,79,.13); }
 .art-overline { display: flex; justify-content: space-between; align-items: center; margin: 0 0 12px; color: #d8c8bb; font-size: 8px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
 .art-index { color: var(--copper-light); font-size: 8px; }
-.hero-art img { display: block; width: 100%; height: auto; aspect-ratio: 310 / 330; object-fit: cover; background: #160b17; }
+ .hero-art img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; background: #160b17; }
 .art-caption { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 17px 1px 0; }
 .caption-kicker { margin: 0 0 5px; color: var(--copper-light); font-size: 9px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
 .art-caption h2 { max-width: 240px; margin: 0; font-size: 17px; line-height: 1.25; }
