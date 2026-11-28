@@ -56,7 +56,7 @@ h1 em { font-style: italic; font-weight: 400; }
 .text-link { color: #e3e0d8; font-size: 11px; font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(227,193,111,.65); padding-bottom: 5px; }
 .text-link span { margin-left: 6px; color: var(--copper-light); }
 .hero-proof { margin-top: 47px; padding-top: 21px; display: flex; align-items: center; gap: 15px; border-top: 1px solid var(--line); color: var(--muted); }
-.proof-number { color: var(--copper-light); font: 600 38px/1 var(--sans); }
+.proof-number { color: var(--copper-light); font: 600 22.8px/1 var(--sans); }
 .proof-text, .proof-study { font-size: 10px; line-height: 1.5; }
 .proof-divider { width: 1px; height: 40px; margin-inline: 11px; background: var(--line); }
 .proof-study strong { color: var(--ink); font-weight: 600; }
