@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://joicelugon.com.br/sitemap.xml
