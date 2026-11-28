@@ -87,16 +87,16 @@ h1 em { font-style: italic; font-weight: 400; }
 .heading-row { display: flex; align-items: end; justify-content: space-between; gap: 34px; margin-top: 18px; }
 .heading-row h2 { margin: 0; }
 .heading-row > p { max-width: 335px; margin: 0 0 5px; color: var(--muted); font-size: 12px; line-height: 1.8; }
-.practice-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; }
-.practice-card { min-height: 292px; position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 13px; padding: 25px; border: 1px solid var(--line); background: linear-gradient(145deg, #17191e, #101115); transition: border-color .2s ease, background .2s ease, transform .2s ease; }
+.practice-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.practice-card { min-height: 250px; position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 11px; padding: 22px; border: 1px solid var(--line); background: linear-gradient(145deg, #17191e, #101115); transition: border-color .2s ease, background .2s ease, transform .2s ease; }
 .practice-card:hover { transform: translateY(-4px); border-color: rgba(227,193,111,.65); background: linear-gradient(145deg, #1c1e23, #121317); }
-.practice-icon { width: 58px; height: 58px; display: grid; place-items: center; margin: 11px 0 7px; border: 1px solid rgba(196,155,75,.6); border-radius: 50%; color: var(--copper-light); }
-.practice-icon svg { width: 34px; height: 34px; }
+.practice-icon { width: 52px; height: 52px; display: grid; place-items: center; margin: 8px 0 4px; border: 1px solid rgba(196,155,75,.6); border-radius: 50%; color: var(--copper-light); }
+.practice-icon svg { width: 30px; height: 30px; }
 .practice-copy { display: block; }
 .practice-kicker { margin: 0 0 7px; color: var(--copper-light); font-size: 8px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
-.practice-copy h3 { margin: 0 0 11px; font-size: clamp(22px, 2.4vw, 29px); line-height: 1.15; }
+.practice-copy h3 { margin: 0 0 9px; font-size: clamp(22px, 2.4vw, 29px); line-height: 1.15; }
 .practice-copy ul { margin: 0; padding-left: 16px; color: #b5b4ae; font-size: 11px; line-height: 1.8; }
-.card-arrow { position: absolute; right: 22px; bottom: 22px; width: 32px; height: 32px; border-color: var(--line); color: var(--copper-light); font-size: 15px; }
+.card-arrow { position: absolute; right: 18px; bottom: 18px; width: 30px; height: 30px; border-color: var(--line); color: var(--copper-light); font-size: 14px; }
 .card-arrow:hover { border-color: var(--copper-light); }
 
 .checklist-strip { position: relative; overflow: hidden; padding-block: 48px 54px; border-block: 1px solid rgba(227,193,111,.27); background: linear-gradient(115deg, #121317, #0b0c0f 70%); color: var(--ink); }
@@ -193,14 +193,14 @@ h1 em { font-style: italic; font-weight: 400; }
   .section-heading { margin-bottom: 22px; }
   .heading-row { align-items: flex-start; flex-direction: column; gap: 10px; margin-top: 14px; }
   .heading-row > p { max-width: 350px; }
-  .practice-list { grid-template-columns: 1fr; }
-  .practice-card { min-height: 220px; padding: 20px; }
-  .practice-icon { width: 46px; height: 46px; margin: 7px 0 3px; }
-  .practice-icon svg { width: 27px; height: 27px; }
+  .practice-list { grid-template-columns: 1fr; gap: 9px; }
+  .practice-card { min-height: 188px; padding: 18px; gap: 9px; }
+  .practice-icon { width: 42px; height: 42px; margin: 5px 0 2px; }
+  .practice-icon svg { width: 24px; height: 24px; }
   .practice-kicker { font-size: 8px; }
-  .practice-copy h3 { font-size: 25px; }
+  .practice-copy h3 { font-size: 22px; }
   .practice-copy ul { font-size: 10px; }
-  .card-arrow { width: 30px; height: 30px; font-size: 14px; }
+  .card-arrow { right: 15px; bottom: 15px; width: 28px; height: 28px; font-size: 13px; }
   .checklist-strip { padding-block: 30px 36px; }
   .checklist-content { align-items: flex-start; flex-direction: column; gap: 15px; margin-top: 14px; }
   .checklist-content h2 { max-width: 450px; }
