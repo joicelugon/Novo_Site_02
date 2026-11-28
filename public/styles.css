@@ -74,7 +74,7 @@ h1 em { font-style: italic; font-weight: 400; }
 .ornament-two { width: 88px; height: 88px; left: -48px; bottom: 44px; }
 
 .intro-band { padding-block: 96px 100px; background: var(--paper-deep); border-block: 1px solid rgba(255,255,255,.035); }
-.intro-grid { display: grid; grid-template-columns: 170px minmax(0, 1fr) 225px; gap: clamp(30px, 5.5vw, 82px); align-items: start; }
+.intro-grid { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: clamp(30px, 5.5vw, 82px); align-items: start; }
 .intro-grid > .section-label { padding-top: 12px; }
 .section-label { white-space: nowrap; }
 .section-label > span:first-child { color: var(--copper-light); font: 600 16px/1 var(--sans); letter-spacing: 0; }
@@ -83,10 +83,6 @@ h1 em { font-style: italic; font-weight: 400; }
 .intro-signature { display: flex; align-items: center; gap: 13px; font: 500 15px var(--serif); }
 .signature-line { display: block; width: 34px; height: 1px; background: var(--copper); }
 .intro-signature small { display: block; margin-top: 5px; color: var(--muted); font: 500 9px var(--sans); letter-spacing: .08em; text-transform: uppercase; }
-.intro-note { position: relative; margin-top: 6px; padding: 22px 0 0 22px; border-left: 1px solid var(--copper); }
-.note-mark { display: block; height: 27px; color: var(--copper-light); font: 500 44px/.8 var(--serif); }
-.intro-note p { margin: 11px 0 20px; color: var(--ink); font: 500 15px/1.6 var(--serif); }
-.note-rule { display: block; width: 28px; height: 1px; background: var(--copper); }
 
 .practice { padding-block: 100px 108px; }
 .section-heading { margin-bottom: 42px; }
@@ -153,7 +149,6 @@ h1 em { font-style: italic; font-weight: 400; }
   h1 { font-size: clamp(40px, 5.6vw, 56px); }
   .hero-art { max-width: 330px; padding: 12px; }
   .intro-grid { grid-template-columns: 130px minmax(0,1fr); gap: 35px; }
-  .intro-note { grid-column: 2; max-width: 380px; }
   .practice-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .contact { column-gap: 5%; }
   .contact-options { gap: 10px; }
@@ -194,7 +189,6 @@ h1 em { font-style: italic; font-weight: 400; }
   .intro-grid > .section-label { padding-top: 0; }
   .intro-main h2, .section-heading h2, .contact h2, .checklist-content h2 { font-size: clamp(31px, 9vw, 44px); }
   .intro-main > p { font-size: 12px; }
-  .intro-note { grid-column: auto; margin: 4px 0 0 3px; }
   .practice { padding-block: 70px 76px; }
   .section-heading { margin-bottom: 29px; }
   .heading-row { align-items: flex-start; flex-direction: column; gap: 13px; margin-top: 18px; }
