@@ -78,7 +78,8 @@ h1 em { font-style: italic; font-weight: 400; }
 .intro-grid > .section-label { padding-top: 12px; }
 .section-label { white-space: nowrap; }
 .intro-main h2, .section-heading h2, .contact h2, .checklist-content h2 { margin-bottom: 20px; font-size: clamp(32px, 3.8vw, 48px); line-height: 1.08; letter-spacing: -.045em; }
-.intro-main > p { max-width: 690px; margin-bottom: 22px; color: #b7b5ae; font-size: 13px; line-height: 1.9; }
+.intro-body { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(20px, 3vw, 32px); align-items: start; }
+.intro-body > p { max-width: 690px; margin-bottom: 22px; color: #b7b5ae; font-size: 13px; line-height: 1.9; }
 .intro-photo { display: none; }
 .intro-signature { display: flex; align-items: center; gap: 13px; font: 500 15px var(--serif); }
 .signature-line { display: block; width: 34px; height: 1px; background: var(--copper); }
@@ -194,7 +195,10 @@ h1 em { font-style: italic; font-weight: 400; }
   .intro-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
   .intro-grid > .section-label { padding-top: 0; }
   .intro-main h2, .section-heading h2, .contact h2, .checklist-content h2 { margin-bottom: 16px; font-size: clamp(27px, 7.7vw, 36px); }
-  .intro-main > p { margin-bottom: 18px; font-size: 12px; }
+  .intro-body { grid-template-columns: minmax(0, 1fr) 90px; gap: 12px; align-items: start; }
+  .intro-body > p { margin-bottom: 0; font-size: 12px; }
+  .intro-photo { display: block; width: 90px; height: auto; aspect-ratio: 2 / 3; object-fit: cover; object-position: center top; justify-self: end; border: 1px solid rgba(196,155,75,.24); border-radius: 10px; }
+  .intro-signature { margin-top: 18px; }
   .practice { padding-block: 52px 58px; }
   .section-heading { margin-bottom: 22px; }
   .heading-row { align-items: flex-start; flex-direction: column; gap: 10px; margin-top: 14px; }
@@ -249,17 +253,22 @@ h1 em { font-style: italic; font-weight: 400; }
   .site-header .header-inner { justify-content: flex-end; }
   .site-opening > .hero { display: none; }
   .intro-grid {
-    grid-template-columns: minmax(0, 1fr) 82px;
-    gap: 18px clamp(24px, 3.5vw, 44px);
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
   }
   .intro-grid > .section-label {
     grid-column: 1 / -1;
     padding-top: 0;
   }
   .intro-main { max-width: 840px; }
+  .intro-body {
+    grid-template-columns: minmax(0, 1fr) 140px;
+    gap: clamp(24px, 3.5vw, 44px);
+    align-items: center;
+  }
   .intro-photo {
     display: block;
-    width: 100%;
+    width: 140px;
     height: auto;
     aspect-ratio: 2 / 3;
     object-fit: cover;
