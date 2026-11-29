@@ -6,4 +6,4 @@
 - [x] Contato: “Contato direto por WhatsApp e e-mail, com os números e endereços da referência.”
 - [x] Navegação, redes sociais e responsividade: “Links para Instagram e TikTok, navegação por seções e rodapé informativo, em layout adaptado a dispositivos móveis.”
 - [x] Logomarca: “Todo lugar onde tenha a logomarca, substitua por esta.”
-- [x] Abertura responsiva: “Desktop permanece exatamente com a arte e composição atuais; tablet utiliza a arte de topo do desktop; apenas celular recebe adaptação vertical com Joice na poltrona preta; preservar links funcionais de áreas de atuação e WhatsApp e o card do e-book.”
+- [x] Abertura mobile: “Apenas na versão celular, remover o destaque de e-book com a foto de blusa vinho e o resumo de 14 anos/pós-graduação; colocar dentro da foto da poltrona preta o título ‘Direito com escuta, estratégia e clareza’, mantendo fonte e cores e reduzindo seu tamanho; exibir os botões Nossos Serviços e Fale Comigo no WhatsApp sobre a foto com o mesmo visual da arte desktop e links funcionais; manter desktop e tablet inalterados.”
