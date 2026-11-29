@@ -79,6 +79,7 @@ h1 em { font-style: italic; font-weight: 400; }
 .section-label { white-space: nowrap; }
 .intro-main h2, .section-heading h2, .contact h2, .checklist-content h2 { margin-bottom: 20px; font-size: clamp(32px, 3.8vw, 48px); line-height: 1.08; letter-spacing: -.045em; }
 .intro-main > p { max-width: 690px; margin-bottom: 22px; color: #b7b5ae; font-size: 13px; line-height: 1.9; }
+.intro-photo { display: none; }
 .intro-signature { display: flex; align-items: center; gap: 13px; font: 500 15px var(--serif); }
 .signature-line { display: block; width: 34px; height: 1px; background: var(--copper); }
 .intro-signature small { display: block; margin-top: 5px; color: var(--muted); font: 500 9px var(--sans); letter-spacing: .08em; text-transform: uppercase; }
@@ -194,6 +195,16 @@ h1 em { font-style: italic; font-weight: 400; }
   .intro-grid > .section-label { padding-top: 0; }
   .intro-main h2, .section-heading h2, .contact h2, .checklist-content h2 { margin-bottom: 16px; font-size: clamp(27px, 7.7vw, 36px); }
   .intro-main > p { margin-bottom: 18px; font-size: 12px; }
+  .intro-photo {
+    display: block;
+    width: 78px;
+    height: auto;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    object-position: center top;
+    justify-self: end;
+    margin-top: -6px;
+  }
   .practice { padding-block: 52px 58px; }
   .section-heading { margin-bottom: 22px; }
   .heading-row { align-items: flex-start; flex-direction: column; gap: 10px; margin-top: 14px; }
@@ -248,11 +259,25 @@ h1 em { font-style: italic; font-weight: 400; }
   .site-header .header-inner { justify-content: flex-end; }
   .site-opening > .hero { display: none; }
   .intro-grid {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 18px;
+    grid-template-columns: minmax(0, 1fr) clamp(126px, 13vw, 156px);
+    gap: 18px clamp(24px, 3.5vw, 44px);
   }
-  .intro-grid > .section-label { padding-top: 0; }
+  .intro-grid > .section-label {
+    grid-column: 1 / -1;
+    padding-top: 0;
+  }
   .intro-main { max-width: 840px; }
+  .intro-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    object-position: center top;
+    align-self: center;
+    border: 1px solid rgba(196,155,75,.24);
+    border-radius: 10px;
+  }
 }
 
 @media (max-width: 900px) {
