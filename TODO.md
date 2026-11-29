@@ -6,3 +6,4 @@
 - [x] Contato: “Contato direto por WhatsApp e e-mail, com os números e endereços da referência.”
 - [x] Navegação, redes sociais e responsividade: “Links para Instagram e TikTok, navegação por seções e rodapé informativo, em layout adaptado a dispositivos móveis.”
 - [x] Logomarca: “Todo lugar onde tenha a logomarca, substitua por esta.”
+- [x] Abertura responsiva: “Desktop permanece exatamente com a arte e composição atuais; tablet utiliza a arte de topo do desktop; apenas celular recebe adaptação vertical com Joice na poltrona preta; preservar links funcionais de áreas de atuação e WhatsApp e o card do e-book.”
