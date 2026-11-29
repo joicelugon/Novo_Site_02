@@ -230,6 +230,20 @@ h1 em { font-style: italic; font-weight: 400; }
 
 @media (min-width: 901px) {
   .desktop-art-hero { display: block; }
+  .desktop-art-visual {
+    aspect-ratio: 1755 / 820;
+    overflow: hidden;
+  }
+  .desktop-art-visual > img {
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+  }
+  .desktop-art-hotspot-services,
+  .desktop-art-hotspot-whatsapp {
+    top: 75.72%;
+    height: 8.63%;
+  }
   .site-header .brand { display: none; }
   .site-header .header-inner { justify-content: flex-end; }
   .site-opening > .hero { display: none; }
