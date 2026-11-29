@@ -247,6 +247,12 @@ h1 em { font-style: italic; font-weight: 400; }
   .site-header .brand { display: none; }
   .site-header .header-inner { justify-content: flex-end; }
   .site-opening > .hero { display: none; }
+  .intro-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+  .intro-grid > .section-label { padding-top: 0; }
+  .intro-main { max-width: 840px; }
 }
 
 @media (max-width: 900px) {
