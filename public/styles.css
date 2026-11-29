@@ -220,6 +220,23 @@ h1 em { font-style: italic; font-weight: 400; }
   .footer-oab, .footer-copy, .back-top { font-size: 8px; }
 }
 
+.desktop-art-hero { display: none; }
+.desktop-art-visual { position: relative; width: 100%; line-height: 0; }
+.desktop-art-visual > img { display: block; width: 100%; height: auto; }
+.desktop-art-hotspot { position: absolute; z-index: 1; display: block; border-radius: 12px; background: transparent; text-decoration: none; cursor: pointer; }
+.desktop-art-hotspot:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.desktop-art-hotspot-services { left: 8.4%; top: 69.3%; width: 18.2%; height: 7.9%; }
+.desktop-art-hotspot-whatsapp { left: 28.1%; top: 69.3%; width: 21.8%; height: 7.9%; }
+
+@media (min-width: 901px) {
+  .desktop-art-hero { display: block; }
+  .site-opening > .hero { display: none; }
+}
+
+@media (max-width: 900px) {
+  .desktop-art-hero { display: none; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
